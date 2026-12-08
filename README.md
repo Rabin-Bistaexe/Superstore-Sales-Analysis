@@ -16,6 +16,23 @@ This project focuses on Exploratory Data Analysis (EDA) of a Superstore sales da
 - Analyse monthly and yearly sales trends.
 - Develop data-driven business recommendations.
 
+## Visualizations
+
+### 1. Yearly Sales
+![Yearly Sales](screenshots/Yearly_Sales.png)
+
+### 2. Profit by Category
+![Profit by Category](screenshots/Profit_by_Product_Category.png)
+
+### 3. Discount vs Average Profit
+![Discount vs Average Profit](screenshots/Discount_vs_Average_Profit.png)
+
+### 4. Profit by Region
+![Profit by Region](screenshots/Profit_By_Region.png)
+
+### 5. Top 10 Products by Profit
+![Top 10 Products by Profit](screenshots/Top_10_Products_by_Profit.png)
+
 ## Tools & Technologies
 
 - Python
